@@ -98,4 +98,5 @@ def curtir_publicacao():
             print("2. Curtir publicação")
             print("3. Vizualizar")
             print
+
             print
